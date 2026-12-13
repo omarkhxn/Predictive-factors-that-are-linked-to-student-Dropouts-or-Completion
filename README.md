@@ -6,14 +6,14 @@ Completed as part of a project at Brunel University.
 
 ## Overview
 - **Goal:** identify and predict student dropout vs. completion.
-- **Target variable:** `newTarget` (binary: 0 / 1) [state what 0 and 1 mean, e.g. 1 = completed].
+- **Target variable:** `newTarget`: 0 = dropped out, 1 = graduated. Students still enrolled were removed, because their outcome is not known yet.
 - **Model:** Decision Tree Classifier (Spark MLlib).
 - **Environment:** Google Colab, Python 3, PySpark 3.4.0.
 
 ## Data
 - **File:** `student_cleaned_data.csv` (cleaned version of the original dataset)
-- **Source:** [dataset name and link]
-- **Size:** 29 columns [add number of rows]
+- **Source:** a public student records dataset. The original file is `raw_student_data.csv` (4,432 rows, 36 columns).
+- **Size:** 3,703 rows and 29 columns after cleaning (R script `CS5811_2165687.Rmd`).
 - **Feature groups:**
   - **Demographic:** marital status, nationality, gender, age at enrolment, displaced, educational special needs
   - **Family background:** mother's and father's qualification and occupation
@@ -62,4 +62,4 @@ Dependencies: `pandas`, `numpy`, `seaborn`, `matplotlib`, `missingno`, `pyspark`
 - Only one model was tested.
 
 ## Acknowledgements
-Dataset credit: [Open Sources -Surveys, Student Records and Institutional Data].
+Dataset credit: public student records data (see `raw_student_data.csv`).
