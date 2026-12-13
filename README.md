@@ -47,7 +47,7 @@ Completed as part of a project at Brunel University.
 - The scores are **weighted averages** across both classes. If one class is much larger than the other, they can hide weaker performance on the smaller class (usually dropouts).
 
 ### Caveats
-- The data was split once at random with no fixed seed, so scores may vary slightly between runs.
+- The data was split once at random with no fixed seed, so scores may vary slightly between runs. Three reruns on 13 December 2026 gave 83.9%, 84.1% and 84.7% accuracy (the table above is the original run).
 - Features such as second-semester grades and evaluations are recorded after enrolment. They are strong predictors but may not be available for early-warning use.
 - The results show association, not causation.
 
