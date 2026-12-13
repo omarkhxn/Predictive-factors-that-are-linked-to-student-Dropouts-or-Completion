@@ -1,5 +1,7 @@
 # Predictive Factors Linked to Student Dropout or Completion
 
+> **In plain words:** I trained a model to predict which students would drop out and which would graduate. It was right 86.2% of the time on students it had not seen.
+
 A PySpark decision tree model that predicts whether a student drops out or completes their studies, based on enrolment, background, academic and economic factors.
 
 Completed as part of a project at Brunel University.
